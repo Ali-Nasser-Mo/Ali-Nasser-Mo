@@ -1,3 +1,6 @@
+![](https://komarev.com/ghpvc/?username=AliEenN&label=PROFILE+VIEWS&color=007FDB&style=for-the-badge)
+
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&size=28&pause=1000&color=007FDB&background=FFFFFF00&center=true&vCenter=true&width=1180&lines=Welcome+to+Ali's+Profile+!;Software+Developer;Full+Stack+Web+Developer;Dot+Net+Developer;Always+Learning+New+Thing+!;Nice+To+Meet+You+.+.+." alt="Typing SVG" /></a>
 
 <h1 align="center">Hi <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="40"/>, I'm Ali Nasser</h1>
