@@ -1,18 +1,27 @@
 ![](https://komarev.com/ghpvc/?username=AliEenN&label=PROFILE+VIEWS&color=007FDB&style=for-the-badge)
-
-
+<a href="https://github.com/AliEenN">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/AliEenN/AliEenN/main/assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/AliEenN/AliEenN/main/assets/hero-light.svg">
+    <img src="https://raw.githubusercontent.com/AliEenN/AliEenN/main/assets/hero-dark.svg"
+      alt="Ali Nasser - Software Engineer" width="100%">
+  </picture>
+</a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&size=28&pause=1000&color=007FDB&background=FFFFFF00&center=true&vCenter=true&width=1180&lines=Welcome+to+Ali's+Profile+!;Software+Developer;Full+Stack+Web+Developer;Dot+Net+Developer;Always+Learning+New+Thing+!;Nice+To+Meet+You+.+.+." alt="Typing SVG" /></a>
 
 <h1 align="center">Hi <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="40"/>, I'm Ali Nasser</h1>
 
 <h3 align="center">👀 I’m interested in Software Engineering</h3> 
 
-<p align="center" dir="auto"> <a target="_blank" rel="noopener noreferrer" href="https://camo.githubusercontent.com/59b34da60e96cdb8562310b9bce58d866ae6ecb9c5d902da794ef3322997a797/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d6167616269796f756e6573266c6162656c3d50726f66696c65253230766965777326636f6c6f723d306537356236267374796c653d666c6174"><img src="https://camo.githubusercontent.com/59b34da60e96cdb8562310b9bce58d866ae6ecb9c5d902da794ef3322997a797/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d6167616269796f756e6573266c6162656c3d50726f66696c65253230766965777326636f6c6f723d306537356236267374796c653d666c6174" alt="agabiyounes" data-canonical-src="https://komarev.com/ghpvc/?username=agabiyounes&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" style="max-width: 100%;"></a></p>
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=AliEenN&label=Profile%20Views&color=0e75b6&style=flat"
+    alt="Profile Views"
+  />
+</p>
 
-<p align="center" dir="auto"><a href="https://github.com/AliEenN">
-  <img width=800 src="https://github-profile-trophy.vercel.app/?username=AliEnN&column=7&no-frame=true" />
-<!--   <img width=800 src="https://github-profile-trophy.vercel.app/?username=AliEnN&column=7&theme=gruvbox&no-frame=true" /> -->
-</a></p>
 
 <img width="250" align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif">
 
@@ -66,10 +75,20 @@
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original-wordmark.svg" alt="linux" width="40" height="40"/> </a>
 </p>
 
-<p align="center"><a href="https://github.com/AliEenN">
+<p align="center"><a href="https://github.com/Ali-Nasser-Mo">
 <img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=AliEenN&show_icons=true&theme=radical&hide_border=true" />
 <img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=AliEenN&show_icons=true&theme=radical&hide_border=true" />
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs?username=AliEenN&show_icons=true&theme=radical&locale=en&layout=compact&hide_border=true" alt="AliEenN" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs?username=AliEenN&show_icons=true&theme=radical&locale=en&layout=compact&hide_border=true" alt="Ali-Nasser-Mo" />
 </a></p>
 
- ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Ali-Nasser-Mo/Ali-Nasser-Mo/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Ali-Nasser-Mo/Ali-Nasser-Mo/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Ali-Nasser-Mo/Ali-Nasser-Mo/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
