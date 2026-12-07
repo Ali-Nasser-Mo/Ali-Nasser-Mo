@@ -1,4 +1,3 @@
-![](https://komarev.com/ghpvc/?username=AliEenN&label=PROFILE+VIEWS&color=007FDB&style=for-the-badge)
 <a href="https://github.com/AliEenN">
   <picture>
     <source media="(prefers-color-scheme: dark)"
@@ -75,12 +74,12 @@
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original-wordmark.svg" alt="linux" width="40" height="40"/> </a>
 </p>
 
-<p align="center"><a href="https://github.com/Ali-Nasser-Mo">
-<img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=AliEenN&show_icons=true&theme=radical&hide_border=true" />
-<img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=AliEenN&show_icons=true&theme=radical&hide_border=true" />
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs?username=AliEenN&show_icons=true&theme=radical&locale=en&layout=compact&hide_border=true" alt="Ali-Nasser-Mo" />
-</a></p>
 
+<p align="center">
+  <a href="https://github.com/Ali-Nasser-Mo">
+    <img width="49%" src="https://streak-stats.demolab.com?user=Ali-Nasser-Mo&theme=radical&hide_border=true" />
+  </a>
+</p>
 
 <p align="center">
   <picture>
